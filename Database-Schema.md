@@ -1,2 +1,1 @@
-# Database Schema
-![Database Schema](https://github.com/Josso7/the-tube/wiki-images/database-schema.png)
+![DB Schema](https://github.com/Josso7/the-tube/blob/wiki-images/database-schema.png)
