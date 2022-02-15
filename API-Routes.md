@@ -6,3 +6,23 @@ Users can login, use a demo account, or signup and create a new account.
 - `POST /login`
 - `GET /signup`
 - `POST /signup`
+
+## Videos
+
+Users can view videos posted by other users and post a new video.
+
+- `GET /videos`
+- `GET /videos/<video_id>`
+- `POST /videos/upload`
+- `PUT /videos/<video_id>`
+- `DELETE /videos/<video_id>`
+
+## Comments 
+
+Logged in users can leave comments on videos and comments.
+
+- `GET /videos/<video_id>/video-comments`
+- `POST /videos/<video_id>/video-comments`
+- `PUT /videos/<video_id>/video-comments/<comment_id>`
+- `DELETE /videos/<video_id>/video-comments/<comment_id>`
+
