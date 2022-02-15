@@ -36,7 +36,7 @@
 | created_at  | DATETIME  | NOT NULL     |
 | updated_at  | DATETIME  | NOT NULL     |
 
-- `user_id references `Users.id`
+- `user_id` references `Users.id`
 - `video_id` references `Videos.id`
 
 ## Likes
