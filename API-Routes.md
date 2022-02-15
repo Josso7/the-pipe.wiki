@@ -26,3 +26,12 @@ Logged in users can leave comments on videos and comments.
 - `PUT /videos/<video_id>/video-comments/<comment_id>`
 - `DELETE /videos/<video_id>/video-comments/<comment_id>`
 
+## Likes 
+
+Logged in users can like videos and comments.
+
+- `GET /videos/<video_id>/likes`
+- `GET /videos/<video_id>/video-comments/<comment_id>`
+- `POST /videos/<video_id>/likes`
+- `POST /videos/<video_id>/video-comments/likes`
+
