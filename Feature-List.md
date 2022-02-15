@@ -44,3 +44,7 @@
 - A logged in user will be able to save a specific video and add it to their watch later list in case they see an interesting video on their feed but can't watch it at the moment. 
 - A logged in user will be able to view their watch later list and watch videos from it.
 - A logged in user will be able to remove videos from their watch later list if they are no longer interested in the video.
+
+## Up next
+
+- Users will be able to see suggested videos on a panel to the right of the video currently playing, that will give users recommendations with a list of many videos to watch.
