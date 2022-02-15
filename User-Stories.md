@@ -21,5 +21,5 @@ As a user...
 # Likes
 As a user...
 - C: If I'm logged in, I want to be able to like comments and videos.
-- R: If I'm logged in, I want to be able to see the amount of likes of other comments and videos.
+- R: If I'm logged in, I want to be able to see the amount of likes on other comments and videos.
 - D: If I'm logged in, I want to be able to unlike my comments and videos.
