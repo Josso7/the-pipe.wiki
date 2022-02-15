@@ -1,3 +1,3 @@
 # Database Schema
 
-![Database Schema](https://imgur.com/a/M5oVCvN)
+![Imgur](http://i.imgur.com/a/M5oVCvN)
