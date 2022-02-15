@@ -34,4 +34,13 @@ Logged in users can like videos and comments.
 - `GET /videos/<video_id>/video-comments/<comment_id>`
 - `POST /videos/<video_id>/likes`
 - `POST /videos/<video_id>/video-comments/likes`
+- `DELETE /videos/<video_id>/likes`
+- `DELETE /videos/<video_id>/video-comments/<comment_id>/likes`
 
+## SUBSCRIBERS 
+
+Logged in users can subscribe to others to keep up with any new videos they upload.
+
+- `GET /users/channels/<user_id>`
+- `POST /users/channels/<user_id>`
+- `DELETE /users/channels/<user_id>`
