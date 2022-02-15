@@ -23,3 +23,9 @@ As a user...
 - C: If I'm logged in, I want to be able to like comments and videos.
 - R: If I'm logged in, I want to be able to see the amount of likes on other comments and videos.
 - D: If I'm logged in, I want to be able to unlike my comments and videos.
+
+# Subscribers
+As a user...
+- C: If I'm logged in, I want to be able to subscribe to other users to see their videos on my subscriber feed.
+- R: I want to be able to see the number of subscribers a user has.
+- D: I want to be able to unsubscribe to users I am no longer interested in.
