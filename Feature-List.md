@@ -20,6 +20,8 @@
 - A logged in user can edit a comment on a specific video.
 - A logged in user can delete their comment on a specific video.
 
+# Bonus Features
+
 ## Likes
 
 - A user can view the amount of likes a video or comment has.
@@ -30,8 +32,6 @@
 
 - A logged in user can subscribe to other users to keep updated on any new videos they upload.
 - A logged in user can unsubscribe to other users they were previously subscribed to but are no longer interested in.
-
-# Bonus Features
 
 ## Playlists
 
